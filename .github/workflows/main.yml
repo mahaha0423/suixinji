@@ -14,6 +14,7 @@ jobs:
           if [ -f suixinji-src.zip ]; then
             unzip -q -o suixinji-src.zip
           fi
+          plutil -lint Suixinji.xcodeproj/project.pbxproj || true
 
       - name: Build unsigned IPA
         run: |
