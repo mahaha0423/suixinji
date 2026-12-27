@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">随心记</string>
+    <string name="accessibility_desc">随心记读取支付完成页面上的金额文字,自动识别并记入账本。仅在微信、支付宝、云闪付等支付类应用的完成页面读取金额,不读取聊天内容,数据只保存在本机,不上传。</string>
+    <string name="notification_desc">随心记读取支付到账通知,自动识别金额并记账。数据只保存在本机。</string>
+    <string name="widget_desc">在桌面显示本月消费构成:总支出和分类占比(4×2),点一下打开随心记。</string>
+    <string name="widget_mini_desc">今日支出与本月支出速览(2×2),一键记一笔。</string>
+    <string name="widget_bar_desc">一行速览今日与本月支出(4×1),一键记一笔。</string>
+    <string name="widget_large_desc">月度总览(4×4):今日、本月、预算与消费构成。</string>
+</resources>
