@@ -1,0 +1,21 @@
+# 3b-1 四级取用双端对值用例表(ACC-01..08/10/13..16;ACC-09/11/12 属写入纪律/3b-2,web 钉另核)
+# 字段:name	 sel	 of	 merchant	 dir	 expect	 accounts	 habits
+# accounts=id~name~dexp~dinc 逗号连接;habits=merchant~acctid 逗号连接(可空)
+acc01-tail-seg		尾号9426	肯德基	out	a1	a1~招行9426~0~0,a2~微信零钱~0~0
+acc01b-tail-name		尾号9426	x	out	a1	a1~尾号9426~0~0
+acc02-phone-guard		尾号4567	x	out		a1~招行(13812345678)~0~0
+acc03-tail-multi		尾号9426	x	out		a1~招行9426~0~0,a2~建行9426~0~0
+acc04-channel-word		微信	x	out	a1	a1~微信零钱~0~0
+acc05-tail-wins		尾号9426	x	out	a2	a1~微信零钱~0~0,a2~招行9426~0~0
+acc06-exact-name		工资卡	x	out	a1	a1~工资卡~0~0,a2~工资卡备用~0~0
+acc06b-exact-multi		工资卡	x	out		a1~工资卡~0~0,a2~工资卡~0~0
+acc07a-label-sms		银行短信	x	out	a1	a1~微信零钱~1~0,a2~银行短信~0~0
+acc07b-label-auto		自动识别	x	out	a1	a1~微信零钱~1~0,a2~自动识别~0~0
+acc08-habit			肯德基	out	h1	a1~现金~1~0,h1~微信零钱~0~0	肯德基~h1
+acc10-stale-habit			肯德基	out	a1	a1~现金~1~0	肯德基~gone
+acc13a-none-short	none	尾号9426	肯德基	out		a1~招行9426~1~0	肯德基~a1
+acc13b-sel-wins	a2	尾号9426	肯德基	out	a2	a1~招行9426~1~0,a2~工资卡~0~0	肯德基~a1
+acc13c-sel-invalid-falls	gone		肯德基	out	h1	a1~现金~1~0,h1~零钱~0~0	肯德基~h1
+acc14-in-default				in	a2	a1~现金~1~0,a2~工资卡~0~1
+acc15-alias-word		招行	x	out	a1	a1~招商银行~0~0
+acc16-word-multi		微信	x	out		a1~微信零钱~0~0,a2~微信红包卡~0~0
